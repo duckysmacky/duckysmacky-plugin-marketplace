@@ -77,6 +77,16 @@
       "description": "Practical agent skills for common day-to-day development workflows",
       "category": "development",
       "tags": ["development", "changelog", "release-notes", "git"]
+    },
+    {
+      "name": "orchestration-skills",
+      "source": {
+        "source": "github",
+        "repo": "duckysmacky/orchestration-skills"
+      },
+      "description": "Diverse and flexible skills for agent orchestration and organisation",
+      "category": "development",
+      "tags": ["orchestration", "subagents", "multi-agent", "delegation", "autonomous"]
     }
   ]
 }

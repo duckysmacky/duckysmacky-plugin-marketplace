@@ -12,6 +12,7 @@ This repository contains marketplace manifests for Claude and Codex, which provi
 | Lid guard | v1.0.0 | Keeps a Linux laptop awake with the lid closed while an AI coding agent works | [duckysmacky/lid-guard-plugin](https://github.com/duckysmacky/lid-guard-plugin) |
 | German mode | v1.0.0 | Practice German in every conversation, with translations into your own language(s), vocabulary summaries, and corrections | [duckysmacky/german-mode-skill](https://github.com/duckysmacky/german-mode-skill) |
 | Development skills | v1.0.0 | Practical agent skills for common day-to-day development workflows | [duckysmacky/development-skills](https://github.com/duckysmacky/development-skills) |
+| Orchestration skills | v1.0.0 | Diverse and flexible skills for agent orchestration and organisation | [duckysmacky/orchestration-skills](https://github.com/duckysmacky/orchestration-skills) |
 
 ## How to install
 
