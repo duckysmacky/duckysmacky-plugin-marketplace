@@ -6,15 +6,17 @@ This repository contains marketplace manifests for Claude and Codex, which provi
 
 | Plugin name | Version | Description | Repository |
 | --- | --- | --- | --- |
-| Context manager | v1.1.0 | Preserve engineering context across long-running tasks, sessions, and coding agents. | [duckysmacky/context-manager-skill](https://github.com/duckysmacky/context-manager-skill) |
-| Guitar setup | v1.0.0 | Configure guitar and amplifier settings to play a certain song | [duckysmacky/guitar-setup-skill](https://github.com/duckysmacky/guitar-setup-skill) |
-| Loom | v1.3.0 | Drive your self-hosted Loom graph (projects, studies, ideas) with agents | [duckysmacky/loom](https://github.com/duckysmacky/loom) |
-| Lid guard | v1.0.0 | Keeps a Linux laptop awake with the lid closed while an AI coding agent works | [duckysmacky/lid-guard-plugin](https://github.com/duckysmacky/lid-guard-plugin) |
-| German mode | v1.0.0 | Practice German in every conversation, with translations into your own language(s), vocabulary summaries, and corrections | [duckysmacky/german-mode-skill](https://github.com/duckysmacky/german-mode-skill) |
-| Development skills | v1.0.0 | Practical agent skills for common day-to-day development workflows | [duckysmacky/development-skills](https://github.com/duckysmacky/development-skills) |
-| Orchestration skills | v1.0.0 | Diverse and flexible skills for agent orchestration and organisation | [duckysmacky/orchestration-skills](https://github.com/duckysmacky/orchestration-skills) |
+| Context manager | [![version](https://badgen.net/github/tag/duckysmacky/context-manager-skill?label=version&color=blue)](https://github.com/duckysmacky/context-manager-skill/releases/latest) | Preserve engineering context across long-running tasks, sessions, and coding agents. | [duckysmacky/context-manager-skill](https://github.com/duckysmacky/context-manager-skill) |
+| Guitar setup | [![version](https://badgen.net/github/tag/duckysmacky/guitar-setup-skill?label=version&color=blue)](https://github.com/duckysmacky/guitar-setup-skill/releases/latest) | Configure guitar and amplifier settings to play a certain song | [duckysmacky/guitar-setup-skill](https://github.com/duckysmacky/guitar-setup-skill) |
+| Loom | [![version](https://badgen.net/github/tag/duckysmacky/loom?label=version&color=blue)](https://github.com/duckysmacky/loom/releases/latest) | Drive your self-hosted Loom graph (projects, studies, ideas) with agents | [duckysmacky/loom](https://github.com/duckysmacky/loom) |
+| Lid guard | [![version](https://badgen.net/github/tag/duckysmacky/lid-guard-plugin?label=version&color=blue)](https://github.com/duckysmacky/lid-guard-plugin/releases/latest) | Keeps a Linux laptop awake with the lid closed while an AI coding agent works | [duckysmacky/lid-guard-plugin](https://github.com/duckysmacky/lid-guard-plugin) |
+| German mode | [![version](https://badgen.net/github/tag/duckysmacky/german-mode-skill?label=version&color=blue)](https://github.com/duckysmacky/german-mode-skill/releases/latest) | Practice German in every conversation, with translations into your own language(s), vocabulary summaries, and corrections | [duckysmacky/german-mode-skill](https://github.com/duckysmacky/german-mode-skill) |
+| Development skills | [![version](https://badgen.net/github/tag/duckysmacky/development-skills?label=version&color=blue)](https://github.com/duckysmacky/development-skills/releases/latest) | Practical agent skills for common day-to-day development workflows | [duckysmacky/development-skills](https://github.com/duckysmacky/development-skills) |
+| Orchestration skills | [![version](https://badgen.net/github/tag/duckysmacky/orchestration-skills?label=version&color=blue)](https://github.com/duckysmacky/orchestration-skills/releases/latest) | Diverse and flexible skills for agent orchestration and organisation | [duckysmacky/orchestration-skills](https://github.com/duckysmacky/orchestration-skills) |
 
 ## How to install
+
+To upload a single skill to a chat app, download its ZIP from the latest release of [Guitar setup](https://github.com/duckysmacky/guitar-setup-skill/releases/latest) or [German mode](https://github.com/duckysmacky/german-mode-skill/releases/latest).
 
 ### Claude
 
@@ -90,6 +92,12 @@ Antigravity does not support third-party marketplaces, so install a plugin strai
 
 ```sh
 agy plugin install https://github.com/duckysmacky/<plugin-repository>
+```
+
+Loom's plugin lives in a subfolder, so it needs the full path. This installs its skill only; see the [Loom plugin README](https://github.com/duckysmacky/loom/tree/master/agent-plugin#antigravity) for the MCP server:
+
+```sh
+agy plugin install https://github.com/duckysmacky/loom/tree/master/agent-plugin
 ```
 
 #### Gemini app (desktop and app)
