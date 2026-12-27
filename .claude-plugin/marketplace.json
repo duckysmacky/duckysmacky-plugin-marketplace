@@ -15,8 +15,8 @@
       "description": "Preserve engineering context across long-running tasks, sessions, and coding agents.",
       "category": "development",
       "tags": [
-		"context",
-		"issue",
+        "context",
+        "issue",
         "handoff",
         "multi-agent"
       ]
@@ -37,17 +37,22 @@
         "music"
       ]
     },
-	{
-	  "name": "loom",
-	  "source": {
-		"source": "git-subdir",
-		"url": "https://github.com/duckysmacky/loom.git",
-		"path": "agent-plugin"
-	  },
-	  "description": "Drive your self-hosted Loom graph (projects, studies, ideas) from Claude",
-	  "category": "productivity",
-	  "tags": ["loom", "mcp", "projects", "learning"]
-	},
+    {
+      "name": "loom",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/duckysmacky/loom.git",
+        "path": "agent-plugin"
+      },
+      "description": "Connect your agent to your self-hosted Loom graph of projects, studies and ideas: read it, plan learning paths, create and update nodes, and log progress.",
+      "category": "productivity",
+      "tags": [
+        "loom",
+        "mcp",
+        "projects",
+        "learning"
+      ]
+    },
     {
       "name": "lid-guard",
       "source": {
@@ -56,7 +61,13 @@
       },
       "description": "Keeps a Linux laptop awake with the lid closed while an AI coding agent works, using a systemd-logind inhibitor lock. Modes: off, task, session.",
       "category": "utility",
-      "tags": ["lid", "suspend", "systemd", "laptop", "hooks"]
+      "tags": [
+        "lid",
+        "suspend",
+        "systemd",
+        "laptop",
+        "hooks"
+      ]
     },
     {
       "name": "german-mode",
@@ -66,7 +77,13 @@
       },
       "description": "Practice German in every conversation: the agent answers in German at your level, translates harder words into your own language(s), and adds a short vocabulary and corrections summary.",
       "category": "utility",
-      "tags": ["german", "language-learning", "deutsch", "vocabulary", "practice"]
+      "tags": [
+        "german",
+        "language-learning",
+        "deutsch",
+        "vocabulary",
+        "practice"
+      ]
     },
     {
       "name": "development-skills",
@@ -76,7 +93,12 @@
       },
       "description": "Practical agent skills for common day-to-day development workflows",
       "category": "development",
-      "tags": ["development", "changelog", "release-notes", "git"]
+      "tags": [
+        "development",
+        "changelog",
+        "release-notes",
+        "git"
+      ]
     },
     {
       "name": "orchestration-skills",
@@ -86,7 +108,13 @@
       },
       "description": "Diverse and flexible skills for agent orchestration and organisation",
       "category": "development",
-      "tags": ["orchestration", "subagents", "multi-agent", "delegation", "autonomous"]
+      "tags": [
+        "orchestration",
+        "subagents",
+        "multi-agent",
+        "delegation",
+        "autonomous"
+      ]
     }
   ]
 }
