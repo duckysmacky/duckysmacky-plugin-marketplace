@@ -67,6 +67,16 @@
       "description": "Practice German in every conversation: the agent answers in German at your level, translates harder words into your own language(s), and adds a short vocabulary and corrections summary.",
       "category": "utility",
       "tags": ["german", "language-learning", "deutsch", "vocabulary", "practice"]
+    },
+    {
+      "name": "development-skills",
+      "source": {
+        "source": "github",
+        "repo": "duckysmacky/development-skills"
+      },
+      "description": "Practical agent skills for common day-to-day development workflows",
+      "category": "development",
+      "tags": ["development", "changelog", "release-notes", "git"]
     }
   ]
 }
